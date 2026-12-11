@@ -23,8 +23,7 @@ std::stringstream print_solution( const std::vector<int>& solution )
 	std::vector<int> queen_by_row( solution.size() );
 	for( int i = 0 ; i < n ; ++i )
 	{
-		int row = solution[ i ];
-		queen_by_row[ row ] = i;
+		queen_by_row[ i ] = solution[ i ];
 		line = line + "--";
 	}
 	
